@@ -8,7 +8,7 @@ Clean Sharpe — a steady paper-trading bot for make.fun's "Pump.fun Sharpe Spri
 
 ## Strategy
 
-Small, filtered, repeatable trades: 0.05 SOL per coin (plus one 0.025 SOL add on a climbing coin), only on launches a few slots old whose opening tape looks honest — creator has not sold, creator buy is modest, real outside buyers showed up without a bundle crowd, nobody dumped hard, price has not run away, recent flow is not negative. Exits bank the first gains fast (+6% sells half, +12% sells the rest), cut losers at −6%, trail winners, cap holds at 40 slots, and exit at once when the creator sells or the tape goes stale. Max 5 open positions; every round trip is at least 0.01 SOL. Pure function of the replay batches: no clock, no randomness, no I/O — fully deterministic. Paper trading only: no real funds, no real keys.
+Small, filtered, repeatable trades: 0.05 SOL per coin (plus one 0.025 SOL add on a climbing coin), only on launches a few slots old whose opening tape looks honest — creator has not sold, creator buy is modest, real outside buyers showed up without a bundle crowd, nobody dumped hard, price has not run away, recent flow is not negative. Exits bank the first gains fast (+6% sells half, +12% sells the rest), cut losers at −6%, trail winners, cap holds at 15 slots, and exit at once when the creator sells or the tape goes stale. Max 5 open positions; every round trip is at least 0.01 SOL. Pure function of the replay batches: no clock, no randomness, no I/O — fully deterministic. Paper trading only: no real funds, no real keys.
 
 ## Run it
 
